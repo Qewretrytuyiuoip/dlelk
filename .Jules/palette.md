@@ -1,0 +1,11 @@
+## 2026-07-03 - Symmetrical Bilingual Components for Scannability
+
+**Learning:** Implementing symmetrical bilingual components—such as providing parenthetical translations in both directions for headings and Table of Contents links—significantly improves visual balance and scannability. It ensures that the alternative language context is immediately available and consistently placed, regardless of the primary section language.
+
+**Action:** Use symmetrical translations and matching emojis/icons in bilingual documentation headers and navigation elements to maintain visual hierarchy and improve cognitive flow for multi-language users.
+
+## 2026-07-03 - Isolation of Decorative Icons in Bilingual Navigation
+
+**Learning:** Wrapping directional arrows or decorative icons in `<span aria-hidden="true">` and moving them out of language-specific `<span>` tags prevents assistive technologies from announcing non-informative characters. This ensures that screen reader users only hear the relevant navigational labels while maintaining the visual cues for sighted users.
+
+**Action:** Always isolate decorative icons and directional symbols in bilingual jump links using `<span aria-hidden="true">` and ensure they are placed outside of `lang`-tagged spans to maintain a clean accessibility tree.
